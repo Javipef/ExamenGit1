@@ -3,3 +3,6 @@ Tomate
 Jamón
 Cerveza
 Manzanas
+Patatas fritas
+Aceite
+Pescado
